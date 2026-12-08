@@ -36,14 +36,16 @@ to run.
 
 ## Dev results (local grader, `grade-local`, process driver)
 
-| version | dev net PnL | round trips | max drawdown |
-| --- | --- | --- | --- |
-| v1 (0.30 SOL, TP +18%, 150 slots) | — | — | — |
-| v2 (0.40 SOL, TP +18%, 200 slots) | — | — | — |
+| version | dev net PnL | round trips | win rate | max drawdown |
+| --- | --- | --- | --- | --- |
+| v1 (0.30 SOL, TP +18%, 150 slots) | +0.639 SOL | 189 | 36.0% | 4.25% |
+| v2 (0.40 SOL, TP +18%, 200 slots) | **+0.757 SOL** | 189 | 38.6% | 4.19% |
 
-(Filled in after grading; the offline harness-faithful simulator put v2 at
-about +0.97 SOL over the 24 h dev window, positive in all four 6-hour slices,
-with 41–65 qualifying round trips per 6 h and max drawdown under 3%.)
+v2 details: 90% interval +0.024…+1.456 SOL (entirely positive), top 3 coins
+21% of gains (still +0.38 SOL without them), +0.416 SOL even at 2× fees.
+The offline harness-faithful simulator had put v2 at about +0.97 SOL over
+the 24 h dev window, positive in all four 6-hour slices, with 41–65
+qualifying round trips per 6 h.
 
 ## Run it
 
